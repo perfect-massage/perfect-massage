@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERFECT MASSAGE | مساج منزلي رجالي فاخر - 149 ريال شامل</title>
+    <meta name="description" content="مركز بيرفكت مساج (PERFECT MASSAGE) للمساج المنزلي الرجالي على يد أخصائيين محترفين من الفلبين. جلسة متكاملة بـ 149 ريال شامل التوصيل والضريبة.">
+    
+    <!-- استدعاء خط Cairo و Tajawal من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- استدعاء مكتبة أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- استدعاء مكتبة Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- تخصيص ألوان وخطوط الهوية البصرية -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#143d1c',      /* الأخضر الغامق الفاخر من الشعار */
+                            medium: '#235c2d',    /* أخضر متوسط متناسق */
+                            light: '#e8f5e9',     /* أخضر فاتح منعش للخلفيات */
+                            gold: '#d4af37',      /* الذهبي الملكي */
+                            goldLight: '#f3e5ab', /* ذهبي فاتح للتفاصيل */
+                            goldDark: '#aa8520',  /* ذهبي داكن للـ Hover */
+                            cream: '#fcfbf7',     /* خلفية كريمية دافئة */
+                        }
+                    },
+                    boxShadow: {
+                        'gold': '0 10px 25px -5px rgba(212, 175, 55, 0.35)',
+                        'luxury': '0 20px 40px -15px rgba(20, 61, 28, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تأثيرات حركية وجمالية مخصصة */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f5d76e 50%, #b8860b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-gradient-bg {
+            background: linear-gradient(135deg, #d4af37 0%, #e5c158 50%, #b8860b 100%);
+        }
+        .dark-green-gradient {
+            background: linear-gradient(135deg, #0d2b13 0%, #143d1c 60%, #1e5428 100%);
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .whatsapp-pulse {
+            animation: pulse-ring 2s infinite;
+        }
+        .logo-frame {
+            border: 3px solid #d4af37;
+            box-shadow: 0 10px 30px rgba(20, 61, 28, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-brand-cream text-gray-800 antialiased selection:bg-brand-gold selection:text-brand-dark overflow-x-hidden">
+
+    <!-- ================= الشريط العلوي الترويجي ================= -->
+    <div class="dark-green-gradient text-white py-2.5 px-4 text-center text-xs sm:text-sm border-b border-brand-gold/40">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-6">
+            <span class="flex items-center gap-1.5 font-semibold text-brand-goldLight">
+                <i class="fa-solid fa-sparkles text-brand-gold"></i>
+                عرض خاص لفترة محدودة: جلسة مساج متكاملة بـ <strong class="text-white underline decoration-brand-gold">149 ريال فقط</strong> شامل التوصيل والضريبة!
+            </span>
+            <a href="https://wa.me/966576391425?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AC%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%20%D8%A8%D9%80%20149%20%D8%B1%D9%8A%D8%A7%D9%84" 
+               target="_blank" 
+               class="inline-flex items-center gap-1.5 bg-green-600 hover:bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold transition">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                احجز الآن: <span dir="ltr">057 639 1425</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ================= القائمة العلوية (Header) ================= -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- الشعار واسم المركز (SVG مدمج) -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-16 h-12 sm:w-20 sm:h-14 rounded-xl overflow-hidden border-2 border-brand-gold shadow-sm bg-brand-light flex items-center justify-center">
+                        <svg viewBox="0 0 600 380" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شعار PERFECT MASSAGE">
+                            <defs>
+                                <radialGradient id="navBgGrad" cx="50%" cy="35%" r="65%">
+                                    <stop offset="0%" stop-color="#ffffff"/>
+                                    <stop offset="55%" stop-color="#dceac2"/>
+                                    <stop offset="100%" stop-color="#a8c976"/>
+                                </radialGradient>
+                                <linearGradient id="navGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#f7dc6f"/>
+                                    <stop offset="45%" stop-color="#d4af37"/>
+                                    <stop offset="100%" stop-color="#9a7209"/>
+                                </linearGradient>
+                                <linearGradient id="navGreenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#225e2c"/>
+                                    <stop offset="100%" stop-color="#0d2b13"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="600" height="380" fill="url(#navBgGrad)"/>
+                            <ellipse cx="300" cy="252" rx="115" ry="24" fill="none" stroke="url(#navGreenGrad)" stroke-width="7"/>
+                            <ellipse cx="300" cy="252" rx="82" ry="16" fill="none" stroke="url(#navGreenGrad)" stroke-width="6"/>
+                            <path d="M300 218 C312 234 316 244 300 250 C284 244 288 234 300 218 Z" fill="url(#navGreenGrad)"/>
+                            <path d="M294 264 C235 256 195 212 200 136 C203 116 214 116 218 138 C222 178 245 210 294 232 Z" fill="url(#navGreenGrad)"/>
+                            <path d="M306 264 C365 256 405 212 400 136 C397 116 386 116 382 138 C378 178 355 210 306 232 Z" fill="url(#navGreenGrad)"/>
+                            <path d="M214 115 C235 80 268 62 292 58 C264 68 238 88 214 115 Z" fill="url(#navGoldGrad)"/>
+                            <path d="M386 115 C365 80 332 62 308 58 C336 68 362 88 386 115 Z" fill="url(#navGoldGrad)"/>
+                            <g fill="url(#navGoldGrad)" stroke="#8c6408" stroke-width="1.5">
+                                <path d="M300 176 C265 176 235 160 228 142 C252 142 278 154 300 176 Z"/>
+                                <path d="M300 176 C335 176 365 160 372 142 C348 142 322 154 300 176 Z"/>
+                                <path d="M300 174 C268 164 250 136 254 110 C276 122 292 146 300 174 Z"/>
+                                <path d="M300 174 C332 164 350 136 346 110 C324 122 308 146 300 174 Z"/>
+                                <path d="M300 174 C276 146 276 112 300 84 C324 112 324 146 300 174 Z"/>
+                            </g>
+                            <rect x="20" y="286" width="560" height="76" rx="38" fill="url(#navGreenGrad)" stroke="url(#navGoldGrad)" stroke-width="8"/>
+                            <text x="300" y="338" text-anchor="middle" fill="url(#navGoldGrad)" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="42" letter-spacing="1.5">PERFECT MASSAGE</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-lg sm:text-xl font-black tracking-wide text-brand-dark">PERFECT MASSAGE</span>
+                        <span class="block text-xs font-semibold text-brand-goldDark">مساج منزلي رجالي فاخر</span>
+                    </div>
+                </a>
+
+                <!-- روابط التنقل للكمبيوتر -->
+                <nav class="hidden md:flex items-center gap-8 font-bold text-brand-dark">
+                    <a href="#hero" class="hover:text-brand-goldDark transition">الرئيسية</a>
+                    <a href="#offer" class="hover:text-brand-goldDark transition">العرض الخاص</a>
+                    <a href="#services" class="hover:text-brand-goldDark transition">خدماتنا</a>
+                    <a href="#team" class="hover:text-brand-goldDark transition">الأخصائيون</a>
+                    <a href="#booking" class="hover:text-brand-goldDark transition">نموذج الحجز</a>
+                </nav>
+
+                <!-- زر الواتساب في الهيدر -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/966576391425?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D8%B1%D9%83%D8%B2%20PERFECT%20MASSAGE%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D8%AC%D9%84%D8%B3%D8%A9%20%D9%85%D8%B3%D8%A7%D8%AC%20%D9%85%D9%86%D8%B2%D9%84%D9%8A." 
+                       target="_blank" 
+                       class="flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-4 py-2.5 rounded-xl font-bold text-sm sm:text-base shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span class="hidden sm:inline">واتساب:</span>
+                        <span dir="ltr" class="font-extrabold">057 639 1425</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= قسم البطل (Hero Section) ================= -->
+    <section id="hero" class="relative overflow-hidden bg-gradient-to-b from-brand-light/70 via-brand-cream to-white pt-10 pb-16 lg:pt-16 lg:pb-24">
+                <!-- عرض الشعار المدمج كـ SVG عالي الدقة في قسم البطل -->
+                <div class="lg:col-span-5 flex flex-col items-center">
+                    <div class="relative w-full max-w-md">
+                        <!-- إطار ذهبي متوهج خلف الشعار -->
+                        <div class="absolute -inset-2 gold-gradient-bg rounded-3xl blur opacity-40"></div>
+                        <div class="relative bg-white p-3 rounded-3xl logo-frame overflow-hidden">
+                            <svg viewBox="0 0 600 380" class="w-full h-auto rounded-2xl shadow-inner block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شعار مركز PERFECT MASSAGE للمساج المنزلي">
+                                <defs>
+                                    <radialGradient id="heroBgGrad" cx="50%" cy="35%" r="68%">
+                                        <stop offset="0%" stop-color="#ffffff"/>
+                                        <stop offset="50%" stop-color="#e3efd0"/>
+                                        <stop offset="100%" stop-color="#9ec368"/>
+                                    </radialGradient>
+                                    <linearGradient id="heroGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#fff0a6"/>
+                                        <stop offset="35%" stop-color="#e5b83b"/>
+                                        <stop offset="70%" stop-color="#c9971a"/>
+                                        <stop offset="100%" stop-color="#8a6006"/>
+                                    </linearGradient>
+                                    <linearGradient id="heroGreenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="#256930"/>
+                                        <stop offset="60%" stop-color="#143d1c"/>
+                                        <stop offset="100%" stop-color="#091f0d"/>
+                                    </linearGradient>
+                                    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+                                        <feGaussianBlur stdDeviation="4" result="blur"/>
+                                        <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                                    </filter>
+                                </defs>
+                                <!-- الخلفية المضيئة -->
+                                <rect width="600" height="380" fill="url(#heroBgGrad)"/>
+                                <!-- دوائر إضاءة بوكيه ناعمة -->
+                                <circle cx="55" cy="95" r="32" fill="#ffffff" opacity="0.25"/>
+                                <circle cx="38" cy="165" r="24" fill="#ffffff" opacity="0.2"/>
+                                <circle cx="70" cy="215" r="18" fill="#ffffff" opacity="0.18"/>
+                                <!-- سعف النخيل التزييني في الزاوية اليمنى -->
+                                <g opacity="0.88" stroke="#1b4d24" stroke-width="2.5" fill="none">
+                                    <path d="M600 10 Q510 35 445 105" stroke-width="3.5"/>
+                                    <path d="M575 18 Q520 12 465 25" stroke="#3b7a2a"/>
+                                    <path d="M555 26 Q495 25 442 45" stroke="#2d6620"/>
+                                    <path d="M535 36 Q475 42 428 68" stroke="#3b7a2a"/>
+                                    <path d="M515 48 Q460 62 422 92" stroke="#2d6620"/>
+                                    <path d="M565 24 Q555 75 535 125" stroke="#2d6620"/>
+                                    <path d="M545 34 Q530 85 508 132" stroke="#3b7a2a"/>
+                                    <path d="M525 45 Q505 92 482 135" stroke="#2d6620"/>
+                                </g>
+                                <!-- تموجات الماء الخضراء -->
+                                <ellipse cx="300" cy="252" rx="115" ry="24" fill="none" stroke="url(#heroGreenGrad)" stroke-width="7.5"/>
+                                <ellipse cx="300" cy="252" rx="82" ry="16" fill="none" stroke="url(#heroGreenGrad)" stroke-width="6"/>
+                                <!-- قطرة الماء المتوسطة -->
+                                <path d="M300 216 C313 233 317 244 300 251 C283 244 287 233 300 216 Z" fill="url(#heroGreenGrad)"/>
+                                <!-- اليد اليسرى واليمنى تحتضنان الزهرة -->
+                                <path d="M294 265 C234 257 192 212 198 134 C201 114 213 114 217 136 C221 178 245 210 294 232 Z" fill="url(#heroGreenGrad)"/>
+                                <path d="M204 132 C206 118 213 118 216 135 C219 156 226 172 234 184 C218 172 208 154 204 132 Z" fill="url(#heroGoldGrad)" opacity="0.85"/>
+                                <path d="M306 265 C366 257 408 212 402 134 C399 114 387 114 383 136 C379 178 355 210 306 232 Z" fill="url(#heroGreenGrad)"/>
+                                <path d="M396 132 C394 118 387 118 384 135 C381 156 374 172 366 184 C382 172 392 154 396 132 Z" fill="url(#heroGoldGrad)" opacity="0.85"/>
+                                <!-- الهالة الذهبية المحيطة بالزهرة -->
+                                <path d="M214 114 C235 78 268 60 292 56 C264 66 238 87 214 114 Z" fill="url(#heroGoldGrad)"/>
+                                <path d="M386 114 C365 78 332 60 308 56 C336 66 362 87 386 114 Z" fill="url(#heroGoldGrad)"/>
+                                <!-- زهرة اللوتس الذهبية المتوهجة -->
+                                <g fill="url(#heroGoldGrad)" stroke="#8a6006" stroke-width="1.5" filter="url(#softGlow)">
+                                    <!-- بتلات خارجية -->
+                                    <path d="M300 176 C263 176 232 160 225 141 C250 141 277 153 300 176 Z"/>
+                                    <path d="M300 176 C337 176 368 160 375 141 C350 141 323 153 300 176 Z"/>
+                                    <!-- بتلات وسطى -->
+                                    <path d="M300 174 C267 164 248 135 252 108 C275 120 292 145 300 174 Z"/>
+                                    <path d="M300 174 C333 164 352 135 348 108 C325 120 308 145 300 174 Z"/>
+                                    <!-- البتلة المركزية -->
+                                    <path d="M300 174 C274 145 274 110 300 80 C326 110 326 145 300 174 Z"/>
+                                </g>
+                                <!-- الشريط السفلي باسم المركز -->
+                                <rect x="18" y="285" width="564" height="78" rx="39" fill="url(#heroGreenGrad)" stroke="url(#heroGoldGrad)" stroke-width="8"/>
+                                <rect x="25" y="292" width="550" height="64" rx="32" fill="none" stroke="#fff3b0" stroke-width="1.2" opacity="0.5"/>
+                                <text x="300" y="339" text-anchor="middle" fill="url(#heroGoldGrad)" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="43" letter-spacing="1.8">PERFECT MASSAGE</text>
+                            </svg>
+                            <div class="mt-3 pt-3 border-t border-gray-100 flex items-center justify-between px-2">
+                                <span class="text-sm font-extrabold text-brand-dark">خدمة رجالية 100%</span>
+                                <span class="text-xs font-bold text-brand-goldDark flex items-center gap-1">
+                                    <i class="fa-solid fa-star text-brand-gold"></i>
+                                    <i class="fa-solid fa-star text-brand-gold"></i>
+                                    <i class="fa-solid fa-star text-brand-gold"></i>
+                                    <i class="fa-solid fa-star text-brand-gold"></i>
+                                    <i class="fa-solid fa-star text-brand-gold"></i>
+                                    (تقييم 5.0)
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= قسم العرض الخاص البارز ================= -->
+    <section id="offer" class="py-14 dark-green-gradient text-white relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white/10 backdrop-blur-md border-2 border-brand-gold rounded-3xl p-6 sm:p-10 lg:p-12 shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-8 space-y-4 text-center lg:text-right">
+                        <span class="inline-block gold-gradient-bg text-brand-dark font-black px-4 py-1.5 rounded-full text-sm">
+                            <i class="fa-solid fa-fire ml-1"></i> العرض الأقوى في المملكة
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-black text-white">
+                            جلسة مساج منزلي متكاملة بـ <span class="text-brand-gold">149 ريال فقط!</span>
+                        </h2>
+                        <p class="text-brand-light/90 text-base sm:text-lg leading-relaxed">
+                            لا داعي لمغادرة منزلك أو الانتظار في الزحام. نصلك أينما كنت مع سرير المساج الفندقي، مناشف معقمة ذات استخدام واحد، وزيوت عطرية طبيعية مهدئة للأعصاب.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm sm:text-base font-semibold">
+                            <div class="flex items-center gap-2 justify-center lg:justify-start">
+                                <i class="fa-solid fa-check-circle text-brand-gold text-lg"></i>
+                                <span>السعر شامل التوصيل لباب منزلك</span>
+                            </div>
+                            <div class="flex items-center gap-2 justify-center lg:justify-start">
+                                <i class="fa-solid fa-check-circle text-brand-gold text-lg"></i>
+                                <span>السعر شامل ضريبة القيمة المضافة</span>
+                            </div>
+                            <div class="flex items-center gap-2 justify-center lg:justify-start">
+                                <i class="fa-solid fa-check-circle text-brand-gold text-lg"></i>
+                                <span>أخصائيون رجال محترفون من الفلبين</span>
+                            </div>
+                            <div class="flex items-center gap-2 justify-center lg:justify-start">
+                                <i class="fa-solid fa-check-circle text-brand-gold text-lg"></i>
+                                <span>أدوات معقمة ومناشف استخدام مرة واحدة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-4 flex flex-col items-center justify-center bg-brand-dark/80 p-6 rounded-2xl border border-brand-gold/50 text-center">
+                        <span class="text-brand-goldLight text-sm font-bold">السعر النهائي للجلسة</span>
+                        <div class="my-2 flex items-baseline justify-center gap-1">
+                            <span class="text-5xl sm:text-6xl font-black text-brand-gold">149</span>
+                            <span class="text-xl font-bold text-white">ريال</span>
+                        </div>
+                        <span class="text-xs text-gray-300 mb-5">بدون أي رسوم إضافية مخفية</span>
+                        
+                        <a href="https://wa.me/966576391425?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20PERFECT%20MASSAGE%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%20(149%20%D8%B1%D9%8A%D8%A7%D9%84%20%D8%B4%D8%A7%D9%85%D9%84%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%20%D9%88%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9)." 
+                           target="_blank" 
+                           class="w-full flex flex-col items-center justify-center bg-[#25D366] hover:bg-[#1ebe5d] text-white py-3.5 px-5 rounded-xl font-black shadow-lg transition transform hover:scale-105">
+                            <span class="flex items-center gap-2 text-base sm:text-lg">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                                اطلب العرض عبر واتساب
+                            </span>
+                            <span dir="ltr" class="text-sm font-extrabold mt-1">057 639 1425</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= قسم الخدمات (بطاقات جذابة مع زر واتساب لكل خدمة) ================= -->
+    <section id="services" class="py-16 lg:py-24 bg-brand-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-goldDark font-extrabold text-sm tracking-wider uppercase bg-brand-gold/15 px-4 py-1.5 rounded-full">خدماتنا العلاجية والاسترخائية</span>
+                <h2 class="mt-4 text-3xl sm:text-4xl font-black text-brand-dark">اختر الجلسة المناسبة لراحتك</h2>
+                <p class="mt-3 text-gray-600 text-base sm:text-lg">جميع الجلسات تُنفذ باحترافية عالية على يد أخصائيين رجال من الفلبين، وبسعر العرض الموحد <strong class="text-brand-dark">149 ريال شامل التوصيل والضريبة</strong>.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-4xl mx-auto">
+                
+                <!-- الخدمة 1: مساج استرخائي (سويدي) -->
+                <div class="bg-white rounded-3xl p-6 shadow-luxury border border-brand-gold/25 hover:border-brand-gold transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-brand-light text-brand-dark flex items-center justify-center text-3xl mb-5 group-hover:bg-brand-dark group-hover:text-brand-gold transition">
+                            <i class="fa-solid fa-spa"></i>
+                        </div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-xl font-black text-brand-dark">مساج استرخائي (سويدي)</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-5">
+                            تقنيات تدليك ناعمة وانسيابية لتخفيف التوتر العصبي، تنشيط الدورة الدموية، ومنح الجسم والعقل صفاءً وهدوءاً عميقاً.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-100">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-gray-500">شامل التوصيل والضريبة</span>
+                            <span class="text-2xl font-black text-brand-dark">149 <small class="text-sm font-bold">ريال</small></span>
+                        </div>
+                        <a href="https://wa.me/966576391425?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D8%AC%D9%84%D8%B3%D8%A9%20(%D9%85%D8%B3%D8%A7%D8%AC%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%AE%D8%A7%D8%A6%D9%8A%20%D8%B3%D9%88%D9%8A%D8%AF%D9%8A)%20%D8%A8%D9%80%20149%20%D8%B1%D9%8A%D8%A7%D9%84." 
+                           target="_blank" 
+                           class="w-full flex items-center justify-center gap-2 bg-brand-dark hover:bg-[#25D366] text-white py-3 px-4 rounded-xl font-bold text-sm transition shadow-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>احجز هذه الجلسة الآن</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- الخدمة 2: مساج الأنسجة العميقة (علاجي) -->
+                <div class="bg-white rounded-3xl p-6 shadow-luxury border border-brand-gold/25 hover:border-brand-gold transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-brand-light text-brand-dark flex items-center justify-center text-3xl mb-5 group-hover:bg-brand-dark group-hover:text-brand-gold transition">
+                            <i class="fa-solid fa-hand-holding-medical"></i>
+                        </div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-xl font-black text-brand-dark">مساج الأنسجة العميقة</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-5">
+                            مثالي للرياضيين ولمن يعانون من آلام الظهر والرقبة والشد العضلي المزمن، حيث يستهدف طبقات العضلات العميقة لفك العقد العضلية.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-100">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-gray-500">شامل التوصيل والضريبة</span>
+                            <span class="text-2xl font-black text-brand-dark">149 <small class="text-sm font-bold">ريال</small></span>
+                        </div>
+                        <a href="https://wa.me/966576391425?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D8%AC%D9%84%D8%B3%D8%A9%20(%D9%85%D8%B3%D8%A7%D8%AC%20%D8%A7%D9%84%D8%A3%D9%86%D8%B3%D8%AC%D8%A9%20%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC%D9%8A)%20%D8%A8%D9%80%20149%20%D8%B1%D9%8A%D8%A7%D9%84." 
+                           target="_blank" 
+                           class="w-full flex items-center justify-center gap-2 bg-brand-dark hover:bg-[#25D366] text-white py-3 px-4 rounded-xl font-bold text-sm transition shadow-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>احجز هذه الجلسة الآن</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= قسم فريق العمل (أخصائيون رجال من الفلبين) ================= -->
+    <section id="team" class="py-16 bg-white border-y border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-light/60 rounded-3xl p-8 sm:p-12 border border-brand-gold/30">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="inline-flex items-center gap-2 bg-brand-dark text-white px-4 py-1.5 rounded-full text-sm font-bold">
+                            <i class="fa-solid fa-certificate text-brand-gold"></i>
+                            <span>نخبة الأخصائيين</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-black text-brand-dark">
+                            أخصائيون رجال محترفون ومعتمدون من الفلبين
+                        </h2>
+                        <p class="text-gray-700 text-base sm:text-lg leading-relaxed">
+                            في <strong>PERFECT MASSAGE</strong> نحرص على انتقاء أمهر الأخصائيين الرجال من الفلبين، ذوي الخبرة الطويلة والشهادات المعتمدة في فنون المساج العلاجي والاسترخائي، لضمان حصولك على أقصى درجات الراحة والأمان والاحترافية في منزلك.
+                        </p>
+                        <ul class="space-y-3 text-brand-dark font-bold">
+                            <li class="flex items-center gap-3">
+                                <span class="w-7 h-7 rounded-full bg-brand-gold/20 text-brand-goldDark flex items-center justify-center"><i class="fa-solid fa-check"></i></span>
+                                <span>خبرة واسعة في تشخيص نقاط الألم والشد العضلي ومعالجتها.</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-7 h-7 rounded-full bg-brand-gold/20 text-brand-goldDark flex items-center justify-center"><i class="fa-solid fa-check"></i></span>
+                                <span>التزام تام بالمواعيد واللباقة والأمانة واحترام خصوصية المنزل.</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-7 h-7 rounded-full bg-brand-gold/20 text-brand-goldDark flex items-center justify-center"><i class="fa-solid fa-check"></i></span>
+                                <span>تجهيز متكامل يشمل السرير الطبي، الشراشف المعقمة، والزيوت الفاخرة.</span>
+                            </li>
+                        </ul>
+                        <div class="pt-3">
+                            <a href="https://wa.me/966576391425?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%85%D8%B3%D8%A7%D8%AC%20%D9%81%D9%84%D8%A8%D9%8A%D9%86%D9%8A%20%D9%84%D9%84%D9%85%D9%86%D8%B2%D9%84." 
+                               target="_blank" 
+                               class="inline-flex items-center gap-3 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-6 py-3.5 rounded-xl font-extrabold shadow-md transition">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                                <span>اطلب أخصائي فلبيني الآن: <span dir="ltr">057 639 1425</span></span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-gold/20 text-center">
+                            <i class="fa-solid fa-user-doctor text-4xl text-brand-gold mb-3"></i>
+                            <div class="text-2xl font-black text-brand-dark">+7 سنوات</div>
+                            <p class="text-xs font-bold text-gray-500 mt-1">خبرة الأخصائيين</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-gold/20 text-center">
+                            <i class="fa-solid fa-clock text-4xl text-brand-gold mb-3"></i>
+                            <div class="text-2xl font-black text-brand-dark">45 دقيقة</div>
+                            <p class="text-xs font-bold text-gray-500 mt-1">متوسط الوصول لبابك</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-gold/20 text-center">
+                            <i class="fa-solid fa-pump-soap text-4xl text-brand-gold mb-3"></i>
+                            <div class="text-2xl font-black text-brand-dark">100%</div>
+                            <p class="text-xs font-bold text-gray-500 mt-1">أدوات معقمة ومغلفة</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-brand-gold/20 text-center">
+                            <i class="fa-solid fa-face-smile-beam text-4xl text-brand-gold mb-3"></i>
+                            <div class="text-2xl font-black text-brand-dark">+5000</div>
+                            <p class="text-xs font-bold text-gray-500 mt-1">عميل سعيد بخدماتنا</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= قسم نموذج الحجز السريع عبر الواتساب ================= -->
+    <section id="booking" class="py-16 lg:py-24 bg-brand-cream">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-luxury border-2 border-brand-gold overflow-hidden">
+                <div class="dark-green-gradient p-6 sm:p-8 text-center text-white">
+                    <h2 class="text-2xl sm:text-3xl font-black">نموذج الحجز السريع الفوري</h2>
+                    <p class="text-brand-goldLight text-sm sm:text-base mt-2">
+                        أدخل بياناتك وسيتم تحويلك مباشرة إلى واتساب المركز (<span dir="ltr" class="font-bold">057 639 1425</span>) لتأكيد الموعد فوراً
+                    </p>
+                </div>
+
+                <form id="whatsappBookingForm" class="p-6 sm:p-10 space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- حقل الاسم -->
+                        <div>
+                            <label for="clientName" class="block text-sm font-extrabold text-brand-dark mb-2">
+                                <i class="fa-solid fa-user text-brand-gold ml-1"></i> الاسم الكريم
+                            </label>
+                            <input type="text" id="clientName" required placeholder="مثال: عبدالله محمد"
+                                   class="w-full px-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/30 outline-none transition bg-brand-cream/40 font-semibold">
+                        </div>
+
+                        <!-- حقل الحي / الموقع -->
+                        <div>
+                            <label for="clientLocation" class="block text-sm font-extrabold text-brand-dark mb-2">
+                                <i class="fa-solid fa-location-dot text-brand-gold ml-1"></i> الحي / الموقع
+                            </label>
+                            <input type="text" id="clientLocation" required placeholder="اكتب اسم الحي أو الفندق"
+                                   class="w-full px-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/30 outline-none transition bg-brand-cream/40 font-semibold">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- اختيار نوع المساج -->
+                        <div>
+                            <label for="massageType" class="block text-sm font-extrabold text-brand-dark mb-2">
+                                <i class="fa-solid fa-spa text-brand-gold ml-1"></i> نوع الجلسة المطلوبة (149 ريال شامل)
+                            </label>
+                            <select id="massageType" 
+                                    class="w-full px-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/30 outline-none transition bg-brand-cream/40 font-bold text-brand-dark">
+                                <option value="مساج استرخائي (سويدي) - 149 ريال">مساج استرخائي (سويدي) - 149 ريال</option>
+                                <option value="مساج الأنسجة العميقة (علاجي) - 149 ريال">مساج الأنسجة العميقة (علاجي) - 149 ريال</option>
+                            </select>
+                        </div>
+
+                        <!-- الوقت المفضل -->
+                        <div>
+                            <label for="preferredTime" class="block text-sm font-extrabold text-brand-dark mb-2">
+                                <i class="fa-solid fa-clock text-brand-gold ml-1"></i> الوقت المناسب للزيارة
+                            </label>
+                            <select id="preferredTime" 
+                                    class="w-full px-4 py-3.5 rounded-xl border border-gray-300 focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/30 outline-none transition bg-brand-cream/40 font-bold text-brand-dark">
+                                <option value="في أقرب وقت ممكن (الآن)">في أقرب وقت ممكن (الآن)</option>
+                <!-- الشعار ونبذة (SVG مدمج في الفوتر) -->
+                <div class="flex flex-col items-center md:items-start space-y-4">
+                    <div class="w-48 rounded-2xl overflow-hidden border-2 border-brand-gold shadow-lg bg-white p-1">
+                        <svg viewBox="0 0 600 380" class="w-full h-auto rounded-xl block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="شعار PERFECT MASSAGE">
+                            <defs>
+                                <radialGradient id="footBgGrad" cx="50%" cy="35%" r="65%">
+                                    <stop offset="0%" stop-color="#ffffff"/>
+                                    <stop offset="55%" stop-color="#dceac2"/>
+                                    <stop offset="100%" stop-color="#a8c976"/>
+                                </radialGradient>
+                                <linearGradient id="footGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#f7dc6f"/>
+                                    <stop offset="45%" stop-color="#d4af37"/>
+                                    <stop offset="100%" stop-color="#9a7209"/>
+                                </linearGradient>
+                                <linearGradient id="footGreenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#225e2c"/>
+                                    <stop offset="100%" stop-color="#0d2b13"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="600" height="380" fill="url(#footBgGrad)"/>
+                            <ellipse cx="300" cy="252" rx="115" ry="24" fill="none" stroke="url(#footGreenGrad)" stroke-width="7"/>
+                            <ellipse cx="300" cy="252" rx="82" ry="16" fill="none" stroke="url(#footGreenGrad)" stroke-width="6"/>
+                            <path d="M300 218 C312 234 316 244 300 250 C284 244 288 234 300 218 Z" fill="url(#footGreenGrad)"/>
+                            <path d="M294 264 C235 256 195 212 200 136 C203 116 214 116 218 138 C222 178 245 210 294 232 Z" fill="url(#footGreenGrad)"/>
+                            <path d="M306 264 C365 256 405 212 400 136 C397 116 386 116 382 138 C378 178 355 210 306 232 Z" fill="url(#footGreenGrad)"/>
+                            <path d="M214 115 C235 80 268 62 292 58 C264 68 238 88 214 115 Z" fill="url(#footGoldGrad)"/>
+                            <path d="M386 115 C365 80 332 62 308 58 C336 68 362 88 386 115 Z" fill="url(#footGoldGrad)"/>
+                            <g fill="url(#footGoldGrad)" stroke="#8c6408" stroke-width="1.5">
+                                <path d="M300 176 C265 176 235 160 228 142 C252 142 278 154 300 176 Z"/>
+                                <path d="M300 176 C335 176 365 160 372 142 C348 142 322 154 300 176 Z"/>
+                                <path d="M300 174 C268 164 250 136 254 110 C276 122 292 146 300 174 Z"/>
+                                <path d="M300 174 C332 164 350 136 346 110 C324 122 308 146 300 174 Z"/>
+                                <path d="M300 174 C276 146 276 112 300 84 C324 112 324 146 300 174 Z"/>
+                            </g>
+                            <rect x="20" y="286" width="560" height="76" rx="38" fill="url(#footGreenGrad)" stroke="url(#footGoldGrad)" stroke-width="8"/>
+                            <text x="300" y="338" text-anchor="middle" fill="url(#footGoldGrad)" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="42" letter-spacing="1.5">PERFECT MASSAGE</text>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-black text-brand-gold">PERFECT MASSAGE</h3>
+                    <p class="text-sm text-gray-300 leading-relaxed max-w-xs">
+                        الخيار الأول للمساج المنزلي الرجالي الفاخر. نخدمكم على مدار الأسبوع بأيدي أمهر الأخصائيين الرجال من الفلبين.
+                    </p>
+                </div>
+
+                <!-- روابط سريعة -->
+                <div class="space-y-3">
+                    <h4 class="text-lg font-extrabold text-brand-gold mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2.5 text-sm font-semibold text-gray-200">
+                        <li><a href="#hero" class="hover:text-brand-gold transition">الصفحة الرئيسية</a></li>
+                        <li><a href="#offer" class="hover:text-brand-gold transition">عرض 149 ريال الشامل</a></li>
+                        <li><a href="#services" class="hover:text-brand-gold transition">أنواع المساج المتوفرة</a></li>
+                        <li><a href="#team" class="hover:text-brand-gold transition">فريق الأخصائيين الفلبينيين</a></li>
+                        <li><a href="#booking" class="hover:text-brand-gold transition">نموذج الحجز السريع</a></li>
+                    </ul>
+                </div>
+
+                <!-- قسم التواصل المباشر -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-extrabold text-brand-gold">تواصل معنا واحجز الآن</h4>
+                    <p class="text-sm text-gray-300">خدمة العملاء متوفرة للرد الفوري وتنسيق المواعيد عبر الواتساب:</p>
+                    
+                    <a href="https://wa.me/966576391425?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20PERFECT%20MASSAGE%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%AD%D8%AC%D8%B2." 
+                       target="_blank" 
+                       class="inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-6 py-4 rounded-2xl font-black text-lg shadow-lg transition transform hover:scale-105 w-full sm:w-auto">
+                        <i class="fa-brands fa-whatsapp text-3xl"></i>
+                        <div class="text-right">
+                            <span class="block text-xs font-bold text-white/90">اضغط للمحادثة الفورية</span>
+                            <span dir="ltr" class="block text-xl font-black">057 639 1425</span>
+                        </div>
+                    </a>
+
+                    <div class="pt-2 text-xs text-brand-goldLight font-semibold">
+                        <i class="fa-solid fa-clock ml-1"></i> ساعات العمل: يومياً من 12 ظهراً حتى 2 بعد منتصف الليل
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 text-center text-xs sm:text-sm text-gray-400">
+                <p>© جميع الحقوق محفوظة لمركز <span class="text-brand-gold font-bold">PERFECT MASSAGE</span> - مساج منزلي رجالي فاخر.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= زر الواتساب العائم الثابت في الزاوية ================= -->
+    <a href="https://wa.me/966576391425?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D8%AC%D9%84%D8%B3%D8%A9%20%D9%85%D8%B3%D8%A7%D8%AC%20%D9%85%D9%86%D8%B2%D9%84%D9%8A%20(149%20%D8%B1%D9%8A%D8%A7%D9%84)." 
+       target="_blank" 
+       aria-label="تواصل معنا عبر واتساب"
+       class="fixed bottom-5 left-5 z-50 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-4 py-3.5 rounded-full shadow-2xl whatsapp-pulse transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <div class="hidden sm:block text-right pr-1">
+            <span class="block text-[11px] font-bold leading-none opacity-95">احجز عبر واتساب</span>
+            <span dir="ltr" class="block text-sm font-black leading-tight mt-0.5">057 639 1425</span>
+        </div>
+    </a>
+
+    <!-- ================= كود الجافاسكربت لإرسال نموذج الحجز إلى واتساب ================= -->
+    <script>
+        document.getElementById('whatsappBookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // جلب القيم من الحقول
+            const name = document.getElementById('clientName').value.trim();
+            const location = document.getElementById('clientLocation').value.trim();
+            const massageType = document.getElementById('massageType').value;
+            const time = document.getElementById('preferredTime').value;
+            
+            // رقم واتساب المركز بالصيغة الدولية
+            const phoneNumber = '966576391425';
+            
+            // صياغة رسالة الحجز الاحترافية
+            const message = `السلام عليكم مركز *PERFECT MASSAGE* 🌿✨
+أرغب بحجز جلسة مساج منزلي رجالي:
+
+👤 *الاسم:* ${name}
+📍 *الحي / الموقع:* ${location}
+💆‍♂️ *نوع الجلسة:* ${massageType}
+⏰ *الوقت المفضل:* ${time}
+💰 *السعر:* 149 ريال (شامل التوصيل والضريبة)
+
+بانتظار تأكيدكم، شكراً لكم.`;
+
+            // تشفير الرسالة وفتح رابط الواتساب
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
